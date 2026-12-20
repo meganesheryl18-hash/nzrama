@@ -1,0 +1,218 @@
+@font-face{
+    font-family: "SpaceGrotesk";
+    src: url("fonts/SpaceGrotesk-Bold.ttf")
+    format("truetype");
+    font-weight: 700;
+
+}
+
+@font-face{
+     font-family: "SourceSerif4";
+    src: url("fonts/SourceSerif4-Medium.ttf")
+    format("truetype");
+    font-weight: 500;
+
+}
+
+h1, h2, h3, h4{
+    font-family: "SpaceGrotesk", sans-serif;
+    font-weight: 700;
+} 
+
+
+body{
+    font-family: "SourceSerif4", serif;
+    font-weight: 500;
+    background-color: #D6EAF8;
+}
+
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 5px solid;
+    border-color: rgba(7, 116, 116, 0.167);
+    background-color: rgb(255, 255, 255);
+   
+
+}
+
+.logo_nom{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    
+
+}
+
+nav{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -200%;
+    border: 1px solid rgba(255, 255, 255, 1);
+   margin-top: 5px;
+   border-radius: 10px;
+   background-color:rgba(255, 255, 255, 0.2);
+   backdrop-filter: 15px;
+   -webkit-backdrop-filter: 15px; 
+   box-shadow: 5px 10px 10px   rgba(34, 0, 255, 0.1);
+      
+}
+
+.logo_nom img {
+    width: 50px;
+}
+
+.menuNav{
+    position: relative;
+    
+}
+
+nav a{
+    
+    text-decoration: none;
+    margin: 0px;
+    padding: 0px;
+    border: 1px solid;
+    padding: 5px;
+    
+    
+}
+
+ul{
+    list-style-type: none;
+    padding: 0px;
+    
+    
+    
+}
+
+li{
+    margin-bottom: 10px;
+}
+header button{
+    margin-right: 10px;
+    padding: 15px;
+    border-radius: 40px;
+    background: linear-gradient(135deg, #8ec5fc 20%, #e0c3fc 80%); 
+    width: 100px;
+    height: 10px;
+
+    
+}
+
+header button:hover{
+    background: linear-gradient(90deg, pink 0%, rgb(149, 149, 248) 100%) ;
+    width: 95px;
+}
+
+.hero{
+    border: 1px solid rgb(184, 100, 237);
+    width: fit-content;
+    margin-left: 30px;
+    margin-top: 30px;
+    padding: 20px;
+    background-color:rgba(255, 255, 255, 0.203);
+   backdrop-filter: 15px;
+   -webkit-backdrop-filter: 15px; 
+   box-shadow: 5px 10px 10px   rgba(230, 0, 255, 0.1);
+   border-radius: 20px;
+   
+}
+
+.hero h1{
+    font-size: 40px;
+}
+.hero p{
+    font-size: 18px;
+}
+
+.ELS{
+    width: 200px;
+    background-color: rgb(173, 255, 243);
+    margin-left: 30px;
+    margin-top: 30px;
+}
+
+
+main{
+    display: flex;
+    justify-content: space-between;
+    
+}
+
+   
+
+.hero_image img{
+    width: 200px;
+    margin-right: 100px;
+    margin-top: 30px;
+    border-radius: 20px;
+    
+    
+}
+
+.hero_image img:hover{
+    width: 220px;
+    transition: 1s;
+}
+
+
+footer{
+    text-align: center;
+    margin-top: 150px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    margin-right: 0px;
+    border: 1px solid pink;
+    background-color: rgba(255, 255, 255, 0.235);
+    backdrop-filter: 15px;
+    -webkit-backdrop-filter: 15px;
+   
+
+    
+}
+
+.domaines{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;  
+    gap: 10px;
+     
+    
+}
+
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+   
+}
+
+.item img{
+    border-radius: 15px;
+}
+
+.hero2 h1{
+    text-align: center;
+    margin-top: 150px;
+}
+
+.hero2 p{
+    font-size: x-large;
+}
+
+.version1{
+    border: 1px solid;
+    width: 580px;
+    padding: 20px;
+    border-radius: 30px;
+    background-color: rgb(239, 232, 128);
+ 
+}
+
+button{
+    font-family: "SpaceGrotesk";
+}
